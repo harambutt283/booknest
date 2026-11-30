@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - BookNest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">📚 BookNest</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#books">Books</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="auth-page">
+    <div class="auth-box">
+        <h2>Create Account</h2>
+        <p>Join the BookNest Family!</p>
+
+        <form onsubmit="event.preventDefault(); alert('Demo registration submitted!');">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Create password" minlength="6" required>
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password" minlength="6" required>
+
+            <button class="btn" type="submit">Create Account</button>
+        </form>
+
+        <p>Already have an account?
+            <a href="signin.html">Sign In</a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <h2>BookNest</h2>
+    <p>Good Books ♥ Happy Minds</p>
+</footer>
+
+</body>
+</html>

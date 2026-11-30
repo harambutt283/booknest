@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - BookNest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">📚 BookNest</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#books">Books</a>
+        <a href="about.html">About</a>
+        <a href="signin.html">Sign In</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+</header>
+
+<section class="contact">
+    <p class="tag">GET IN TOUCH</p>
+    <h2>Contact BookNest</h2>
+    <p>We are always happy to help our readers!</p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Our Information</h3>
+            <p>📧 booknest@example.com</p>
+            <p>📞 0300-1234567</p>
+            <p>📍 Lahore, Pakistan</p>
+        </div>
+
+        <form class="contact-form"
+        onsubmit="event.preventDefault(); alert('Demo message submitted!'); this.reset();">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <input type="text" placeholder="Subject" required>
+
+            <textarea placeholder="Write your message..." required></textarea>
+
+            <button class="btn" type="submit">Send Message</button>
+        </form>
+
+    </div>
+</section>
+
+<footer>
+    <h2>📚 BookNest</h2>
+    <p>Good Books ♥ Happy Minds</p>
+    <p>© 2026 BookNest. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
